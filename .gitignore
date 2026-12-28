@@ -1,0 +1,14 @@
+# Python / IDE
+__pycache__/
+.venv/
+.idea/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Created when the program runs
+Receipts/
+log.txt
+.~lock.*
